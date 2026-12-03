@@ -8,7 +8,7 @@ const Profile = () => (
   <section className="p-2 flex flex-col items-center">
     <img
       src={avatar}
-      className="border-2 border-cyan-50 w-[196px]"
+      className="border-2 border-cyan-50 w-[196px] print:w-[120px]"
       alt="Andrii Ponamarov"
     />
 

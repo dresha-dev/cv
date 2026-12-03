@@ -39,7 +39,7 @@ const skills = [
   {
     name: "Programming Languages",
     description:
-      "Assembly · WebAssembly · C · C++ · Bash · PHP · Python · GO · Rust · Haxe · Java · Swift · Solidity · Ruby",
+      "Assembly · WebAssembly · C · C++ · Bash · PHP · Python · GO · Rust · Haxe · Solidity · SmallTalk",
   },
 ];
 

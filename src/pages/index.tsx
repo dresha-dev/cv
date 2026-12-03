@@ -36,9 +36,9 @@ const IndexPage = () => (
         <Summary />
       </div>
     </header>
-    <div className="">
+    <div className="print:flex print:items-start print:clear-both">
       <div
-        className="w-1/3 float-left clear-left px-4"
+        className="w-1/3 float-left clear-left px-4 print:float-none print:shrink-0"
         aria-label="Skills, Certifications, Languages, Education, and Side Projects"
       >
         <Skills />
@@ -48,7 +48,10 @@ const IndexPage = () => (
         <SideProjects />
         <Cat />
       </div>
-      <div className="w-2/3 float-left" aria-label="Work Experience">
+      <div
+        className="w-2/3 float-left print:float-none print:shrink-0"
+        aria-label="Work Experience"
+      >
         <History />
       </div>
     </div>
